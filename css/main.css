@@ -1,0 +1,62 @@
+/* root style */
+:root {
+  /* Primary Colors */
+  --Blue_600: hsl(231, 69%, 60%);
+  --Red_400: hsl(0, 94%, 66%);
+
+  /* Neutral Colors */
+  --Grey_50: hsl(0, 0%, 97%);
+  --Blue_950: hsl(229, 31%, 21%);
+}
+
+body {
+  background-color: var(--Grey_50);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 40px;
+  padding: 20px;
+}
+
+header ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  list-style: none;
+  padding: 20px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: var(--Blue_950);
+  font-weight: 600;
+  transition: color 0.3s ease-in;
+}
+
+header ul li a:hover {
+  color: var(--Red_400);
+}
+
+header ul li #login_btn {
+  background-color: var(--Red_400);
+  padding: 13px 28px;
+  border-radius: 8px;
+  color: #fff;
+  transition: all 0.3s ease-in-out;
+}
+
+header ul li #login_btn:hover {
+  background-color: #fff;
+  border: 2px solid var(--Red_400);
+  color: var(--Red_400);
+}
