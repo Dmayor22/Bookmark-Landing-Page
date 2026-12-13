@@ -368,17 +368,12 @@ main {
   text-align: left;
 }
 
-.faq_questions {
+.questions {
   display: flex;
   width: 100%;
   align-items: center;
   justify-content: space-between;
-  padding-bottom: 20px;
-  padding-right: 10px;
-  border-bottom: 2px solid var(--Blue_950);
-  cursor: pointer;
-  color: var(--Blue_950);
-  font-weight: 600;
+  margin-top: 10px;
 }
 
 .faq_questions:first-of-type {
@@ -386,7 +381,25 @@ main {
   padding-top: 0;
 }
 
-.faq_questions img {
+.questions img {
   width: 15px;
   margin-top: 15px;
+  margin-right: 10px;
+}
+
+.faq_questions {
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--Blue_950);
+  cursor: pointer;
+  color: var(--Blue_950);
+  font-weight: 600;
+}
+
+.faq_questions .answers {
+  width: 100%;
+  display: none;
+}
+
+.answers.open {
+  display: block;
 }
