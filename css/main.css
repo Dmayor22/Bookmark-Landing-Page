@@ -400,6 +400,6 @@ main {
   display: none;
 }
 
-.answers.open {
+.faq_questions.open .answers {
   display: block;
 }

@@ -5,7 +5,7 @@ const tabBookmark = document.querySelector(".tab_one");
 const tabSearch = document.querySelector(".tab_two");
 const tabShare = document.querySelector(".tab_three");
 const faqAnswers = document.querySelectorAll(".answers");
-const faqQuestions = document.querySelectorAll(".faq_questions .questions");
+const faqQuestions = document.querySelectorAll(".faq_questions");
 
 // function to handle bookmark switch
 const handleBookmarkSwitch = () => {
@@ -35,32 +35,17 @@ const handleBookmarkSwitch = () => {
 handleBookmarkSwitch();
 
 // handle FAQs
-faqQuestions.forEach((ques) => {
-  // get question
-  ques.addEventListener("click", () => {
-    // open faq answer
-    faqAnswers.forEach((ans) => {
-      ans.classList.toggle("open");
+faqQuestions.forEach((quesItem) => {
+  const getQuestion = quesItem.querySelector(".questions");
 
-      faqQuestions.forEach((faqQues) => {
-        if (faqQues !== ques) {
-          ans.classList.remove("open");
-        }
-      });
+  getQuestion.addEventListener("click", () => {
+    // checking...
+    faqQuestions.forEach((checkQuestItem) => {
+      if (checkQuestItem !== quesItem) {
+        checkQuestItem.classList.remove("open");
+      }
     });
+
+    quesItem.classList.toggle("open");
   });
 });
-
-// faqQuestions.forEach((faqItem) => {
-//   const question = faqItem.querySelector(".questions");
-
-//   question.addEventListener("click", () => {
-//     faqQuestions.forEach((faq) => {
-//       if (faq !== faqItem) {
-//         faq.classList.remove("open");
-//       }
-//     });
-
-//     faqItem.classList.toggle("open");
-//   });
-// });
