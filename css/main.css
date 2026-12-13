@@ -277,3 +277,77 @@ main {
 .left_info img {
   width: 100%;
 }
+
+/* extension downlaod */
+.extension_downlaod {
+  margin: 120px 0px 40px 100px;
+}
+
+.browser_spec {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 20px;
+  padding: 20px;
+}
+
+.broswer {
+  background-color: #fff;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 250px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.4);
+}
+
+#firefox_browser {
+  /* margin-top: 40px; */
+  transform: translateY(20px);
+}
+
+#opera_browser {
+  transform: translateY(50px);
+}
+
+.broswer h3 {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.broswer p {
+  color: var(--Blue_950);
+  opacity: 0.7;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.broswer .big_dots {
+  margin-bottom: 20px;
+}
+
+.broswer .browser_logo {
+  width: 80px;
+  margin: 0 auto;
+}
+
+.broswer button {
+  background: var(--Blue_600);
+  padding: 10px 30px;
+  border: 0;
+  outline: 0;
+  color: #fff;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.broswer button:hover {
+  background: transparent;
+  color: var(--Blue_600);
+  border: 2px solid var(--Blue_600);
+}
