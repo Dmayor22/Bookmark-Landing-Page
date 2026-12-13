@@ -403,3 +403,13 @@ main {
 .faq_questions.open .answers {
   display: block;
 }
+
+.faq_questions.open .questions img {
+  transform: rotate(180deg);
+  color: var(--Red_400);
+}
+
+
+.questions p:hover {
+    color: var(--Red_400);
+}
