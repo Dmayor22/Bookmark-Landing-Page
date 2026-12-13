@@ -398,6 +398,7 @@ main {
 .faq_questions .answers {
   width: 100%;
   display: none;
+  line-height: 1.5;
 }
 
 .faq_questions.open .answers {
@@ -406,10 +407,63 @@ main {
 
 .faq_questions.open .questions img {
   transform: rotate(180deg);
+  filter: hue-rotate(140deg);
+}
+
+.questions p:hover {
   color: var(--Red_400);
 }
 
+.faq_cta {
+  margin-top: 40px;
+}
 
-.questions p:hover {
-    color: var(--Red_400);
+/*  contact_us */
+.contact_us {
+  background: var(--Blue_600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 60px 0;
+  color: #fff;
+  text-align: center;
+}
+
+.contact_us h3 {
+  font-size: 10px;
+  max-width: 250px;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+}
+
+.contact_us p {
+  font-size: 1.5rem;
+  max-width: 350px;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+form {
+  margin-top: 40px;
+  width: 100%;
+}
+
+form input,
+form button {
+  padding: 10px 20px;
+  border: 0;
+  outline: 0;
+  border-radius: 6px;
+
+}
+
+form input {
+  width: 320px;
+}
+
+form button {
+  background-color: var(--Red_400);
+  color: #fff;
+  cursor: pointer;
 }
