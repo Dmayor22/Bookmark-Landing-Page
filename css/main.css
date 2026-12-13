@@ -351,3 +351,42 @@ main {
   color: var(--Blue_600);
   border: 2px solid var(--Blue_600);
 }
+
+.faq {
+  margin: 100px 0;
+}
+
+.faq_desc h2 {
+  font-size: 2rem;
+  text-transform: capitalize;
+}
+
+.faq_questions_containers {
+  margin-top: 40px;
+  width: 100%;
+  max-width: 500px;
+  text-align: left;
+}
+
+.faq_questions {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  padding-right: 10px;
+  border-bottom: 2px solid var(--Blue_950);
+  cursor: pointer;
+  color: var(--Blue_950);
+  font-weight: 600;
+}
+
+.faq_questions:first-of-type {
+  border-top: 2px solid var(--Blue_950);
+  padding-top: 0;
+}
+
+.faq_questions img {
+  width: 15px;
+  margin-top: 15px;
+}
