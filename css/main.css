@@ -499,6 +499,10 @@ footer {
   gap: 20px;
 }
 
+.quick_links img {
+  background-color: #fff;
+}
+
 .quick_links ul {
   display: flex;
   align-items: center;
