@@ -465,6 +465,13 @@ form button {
   background-color: var(--Red_400);
   color: #fff;
   cursor: pointer;
+  transition: all 0.2s ease-in;
+}
+
+form button:hover {
+    background: #fff;
+    border: 2px solid var(--Red_400);
+    color: var(--Red_400);
 }
 
 /* footer */
