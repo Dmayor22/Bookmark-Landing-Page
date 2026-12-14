@@ -8,7 +8,8 @@ const faqAnswers = document.querySelectorAll(".answers");
 const faqQuestions = document.querySelectorAll(".faq_questions");
 const formSubmit = document.querySelector("#form_submit");
 const formEmail = document.querySelector("#email");
-const errIcon = document.querySelector("#form_input");
+const emailContainer = document.querySelector(".form_input");
+const errIcon = document.querySelector("#err_icon");
 const errMsg = document.querySelector("#errmsg");
 
 // function to handle bookmark switch
@@ -69,7 +70,7 @@ const handleFormSubmit = () => {
 
     // check for mail accuracy
     if (!userEmailInput || !emailRegex.test(userEmailInput)) {
-      formEmail.style.border = `2px solid ${formColor.color}`;
+      emailContainer.style.border = `2px solid ${formColor.color}`;
       errIcon.style.display = "block";
       errMsg.style.display = "block";
 
