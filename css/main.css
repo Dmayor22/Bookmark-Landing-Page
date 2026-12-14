@@ -469,9 +469,9 @@ form button {
 }
 
 form button:hover {
-    background: #fff;
-    border: 2px solid var(--Red_400);
-    color: var(--Red_400);
+  background: #fff;
+  border: 2px solid var(--Red_400);
+  color: var(--Red_400);
 }
 
 /* footer */
@@ -527,4 +527,9 @@ footer {
 
 .social_links a {
   outline: 0;
+}
+
+.social_links .social_icons:hover {
+  filter: brightness(70%) saturate(100%) invert(15%) sepia(95%) saturate(5000%)
+    hue-rotate(355deg);
 }
