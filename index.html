@@ -276,16 +276,21 @@
         <h3>35,000+ already joined</h3>
         <p>Stay up-to-date with what we’re doing</p>
 
-        <form>
-          <input
-            type="email"
-            placeholder="Enter your email address"
-            id="email"
-            name="email"
-            required
-          />
+        <form id="form_submit">
+          <div class="form_input">
+            <input
+              type="email"
+              placeholder="Enter your email address"
+              id="email"
+              name="email"
+              required
+            />
+            <img src="./images/icon-error.svg" alt="" id="err_icon" />
+          </div>
+
           <button type="submit">Contact Us</button>
         </form>
+        <p id="errmsg"></p>
       </section>
     </main>
 

@@ -6,6 +6,10 @@ const tabSearch = document.querySelector(".tab_two");
 const tabShare = document.querySelector(".tab_three");
 const faqAnswers = document.querySelectorAll(".answers");
 const faqQuestions = document.querySelectorAll(".faq_questions");
+const formSubmit = document.querySelector("#form_submit");
+const formEmail = document.querySelector("#email");
+const errIcon = document.querySelector("#form_input");
+const errMsg = document.querySelector("#errmsg");
 
 // function to handle bookmark switch
 const handleBookmarkSwitch = () => {
@@ -49,3 +53,29 @@ faqQuestions.forEach((quesItem) => {
     quesItem.classList.toggle("open");
   });
 });
+
+// handle form submission
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+const formColor = {
+  color: "hsl(0, 94%, 66%)",
+};
+
+const handleFormSubmit = () => {
+  formSubmit.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const userEmailInput = formEmail.value.trim().toLowerCase();
+
+    // check for mail accuracy
+    if (!userEmailInput || !emailRegex.test(userEmailInput)) {
+      formEmail.style.border = `2px solid ${formColor.color}`;
+      errIcon.style.display = "block";
+      errMsg.style.display = "block";
+
+      errMsg.textContent = "Whoops, make sure it's an email";
+    }
+  });
+};
+
+handleFormSubmit();

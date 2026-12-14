@@ -437,7 +437,7 @@ main {
   text-transform: uppercase;
 }
 
-.contact_us p {
+.contact_us > p {
   font-size: 1.5rem;
   max-width: 350px;
   margin-top: 20px;
@@ -447,6 +447,21 @@ main {
 form {
   margin-top: 40px;
   width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form_input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.form_input img {
+  padding: 0 10px;
+  display: none;
 }
 
 form input,
@@ -465,6 +480,7 @@ form button {
   background-color: var(--Red_400);
   color: #fff;
   cursor: pointer;
+  margin-left: 10px;
   transition: all 0.2s ease-in;
 }
 
@@ -472,6 +488,22 @@ form button:hover {
   background: #fff;
   border: 2px solid var(--Red_400);
   color: var(--Red_400);
+}
+
+#errmsg {
+  color: var(--Red_400);
+  background-color: var(--Red_400);
+  color: #fff;
+  border: 2px solid red;
+  margin: 0;
+  width: 100%;
+  font-size: 14px;
+  text-align: left;
+  align-self: flex-start;
+  margin-left: 521px;
+  max-width: 363px;
+  font-style: italic;
+  display: none;
 }
 
 /* footer */
