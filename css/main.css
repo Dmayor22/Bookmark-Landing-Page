@@ -64,7 +64,7 @@ header ul li #login_btn:hover {
 
 /* main */
 main {
-  margin: 50px 0;
+  margin-top: 50px;
 }
 
 .hero {
@@ -455,7 +455,6 @@ form button {
   border: 0;
   outline: 0;
   border-radius: 6px;
-
 }
 
 form input {
@@ -466,4 +465,59 @@ form button {
   background-color: var(--Red_400);
   color: #fff;
   cursor: pointer;
+}
+
+/* footer */
+footer {
+  background-color: var(--Blue_950);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.footer_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1300px;
+}
+
+.quick_links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.quick_links ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.quick_links ul li a {
+  color: var(--Grey_50);
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.2s ease-in;
+}
+
+.quick_links ul li a:hover {
+  color: var(--Red_400);
+}
+
+.social_links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.social_links a {
+  outline: 0;
 }
