@@ -11,6 +11,9 @@ const formEmail = document.querySelector("#email");
 const emailContainer = document.querySelector(".form_input");
 const errIcon = document.querySelector("#err_icon");
 const errMsg = document.querySelector("#errmsg");
+const hamburger = document.querySelector(".hamburger");
+const closeIcon = document.querySelector(".close");
+const mobileNav = document.querySelector(".mobile_nav");
 
 // function to handle bookmark switch
 const handleBookmarkSwitch = () => {
@@ -80,3 +83,13 @@ const handleFormSubmit = () => {
 };
 
 handleFormSubmit();
+
+// menu display
+hamburger.addEventListener("click", () => {
+  mobileNav.style.display = "block";
+  closeIcon.style.display = "block";
+});
+closeIcon.addEventListener("click", () => {
+  mobileNav.style.display = "none";
+});
+

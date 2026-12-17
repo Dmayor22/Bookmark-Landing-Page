@@ -21,14 +21,48 @@
   </head>
   <body>
     <header>
-      <img src="./images/logo-bookmark.svg" alt="" class="logo" />
+      <div class="header_container">
+        <img src="./images/logo-bookmark.svg" alt="" class="logo" />
 
-      <ul>
-        <li><a href="#">FEATURES</a></li>
-        <li><a href="#">PRICING</a></li>
-        <li><a href="#">CONTACT</a></li>
-        <li><a href="#" id="login_btn">LOGIN</a></li>
-      </ul>
+        <ul class="desktop_view">
+          <li><a href="#">FEATURES</a></li>
+          <li><a href="#">PRICING</a></li>
+          <li><a href="#">CONTACT</a></li>
+          <li><a href="#" id="login_btn">LOGIN</a></li>
+        </ul>
+
+        <img src="./images/icon-hamburger.svg" alt="" class="hamburger" />
+
+        <!-- mobile nav -->
+        <div class="mobile_nav">
+          <div class="top_nav">
+            <img src="./images/logo-bookmark.svg" alt="" class="logo" />
+
+            <img src="./images/icon-close.svg" alt="" class="close" />
+          </div>
+
+          <ul class="mobile_view">
+            <li><a href="#">FEATURES</a></li>
+            <li><a href="#">PRICING</a></li>
+            <li><a href="#">CONTACT</a></li>
+          </ul>
+
+          <a href="#" id="login_btn">LOGIN</a>
+
+          <!-- social icons -->
+          <div class="social_links mobile_social_links" >
+            <a href="#"
+              ><img
+                src="./images/icon-facebook.svg"
+                alt=""
+                class="social_icons"
+            /></a>
+            <a href="#"
+              ><img src="./images/icon-twitter.svg" alt="" class="social_icons"
+            /></a>
+          </div>
+        </div>
+      </div>
     </header>
 
     <main>
