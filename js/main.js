@@ -91,5 +91,5 @@ hamburger.addEventListener("click", () => {
 });
 closeIcon.addEventListener("click", () => {
   mobileNav.style.display = "none";
+  hamburger.style.display = "none";
 });
-
