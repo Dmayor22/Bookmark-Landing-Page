@@ -135,12 +135,15 @@ main {
 }
 
 .hero {
-  margin-left: 100px;
   position: relative;
+  padding: 0 20px 0 100px;
+}
+
+.hero_container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-right: 50px;
+  width: 100%;
 }
 
 .hero_info {
@@ -653,5 +656,9 @@ footer {
 
   .desktop_view {
     display: none;
+  }
+
+  .hero_container {
+    flex-direction: column-reverse;
   }
 }
