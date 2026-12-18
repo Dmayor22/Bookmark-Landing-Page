@@ -658,7 +658,29 @@ footer {
     display: none;
   }
 
+  .hero {
+    padding: 20px 40px;
+    border: 2px solid;
+  }
+
   .hero_container {
     flex-direction: column-reverse;
+  }
+
+  .bg-shape {
+    top: 145px;
+  }
+
+  .right_info img {
+    width: 100%;
+  }
+
+  .hero_info {
+    border: 2px solid;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
   }
 }
